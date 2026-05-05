@@ -1,0 +1,25 @@
+# ─── Core ────────────────────────────────────────────────────
+Django==6.0.4
+djangorestframework==3.17.1
+
+# ─── Authentication ──────────────────────────────────────────
+djangorestframework_simplejwt==5.5.1
+PyJWT==2.12.1
+
+# ─── CORS ────────────────────────────────────────────────────
+django-cors-headers==4.9.0
+
+# ─── Admin Theme ─────────────────────────────────────────────
+django-jazzmin==3.0.4
+
+# ─── Image Processing ──────────────────────────────────────
+Pillow==12.2.0
+
+# ─── Environment Variables ──────────────────────────────────
+python-dotenv==1.1.0
+
+# ─── PostgreSQL (for production) ────────────────────────────
+psycopg2-binary==2.9.10
+
+# ─── WSGI Server (for production) ──────────────────────────
+gunicorn==23.0.0
